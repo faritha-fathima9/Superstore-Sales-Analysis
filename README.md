@@ -52,8 +52,7 @@ Conclusion
 
 ##Dashboard Preview
 
-  ![Superstore Sales Dashboard]
-  (Dashboard_Preview.png)
+ ![Dashboard Preview](./Dashboard_Preview.png)
 
 ---
 
