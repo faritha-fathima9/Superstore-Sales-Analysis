@@ -50,6 +50,11 @@ Conclusion
 
   This project helped me gain practical experience in data cleaning, data analysis, SQL querying, KPI development, and interactive dashboard creation using Excel, MySQL, and Power BI.
 
+##Dashboard Preview
+
+  ![Superstore Sales Dashboard]
+  (Dashboard_Preview.png)
+
 ---
 
 Project Type: Data Analytics | Author: FarithaFathima
