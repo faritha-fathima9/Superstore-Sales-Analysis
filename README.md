@@ -52,4 +52,4 @@ Conclusion
 
 ---
 
-Project Type: Data Analytics | Author: Faritha Fathima
+Project Type: Data Analytics | Author: FarithaFathima
