@@ -52,7 +52,7 @@ Conclusion
 
 ##Dashboard Preview
 
- ![Dashboard Preview](./Dashboard_Preview.png)
+ ![Dashboard Preview](./main_dashboard.png)
 
 ---
 
